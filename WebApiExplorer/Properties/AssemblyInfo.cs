@@ -7,9 +7,9 @@ using System.Runtime.InteropServices;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyCopyright("Copyright 2013-2022 StatPro Ltd. - a member of StatPro Group plc")]
+[assembly: AssemblyCopyright("Copyright 2013-2026 Confluence")]
 [assembly: AssemblyTrademark("")]
-[assembly: AssemblyProduct("StatPro Revolution Web API Explorer")]
+[assembly: AssemblyProduct("Revolution Web API Explorer")]
 [assembly: AssemblyInformationalVersion("1.0.0.0000")]			  // = product version
 [assembly: AssemblyTitle("StatPro.Revolution.WebApiExplorer")]
 [assembly: AssemblyDescription("An explorer web app for the Revolution Web API")]
